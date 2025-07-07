@@ -12,15 +12,28 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+  .mockup-container {
+      position: relative;
+      width: 500px; /* set width same as your PNG */
+      height: 800px; /* set height same as your PNG */
+      background-image: url('/Capture12.png'); /* your mockup image */
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      background-color: #254F1A;
+      
+    }
+
+    .form-overlay {
+      position: absolute;
+    
+    }
+
